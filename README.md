@@ -2,9 +2,9 @@
 
 # github stats
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=denismmartins-web&theme=midnight-purple)](https://git.io/streak-stats)
-
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/denismmartins-web/github-readme-streak-stats/vercel/profile/streak.svg" alt="GitHub Streak" />
+</p>
 <!--
 **denismmartins-web/denismmartins-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
